@@ -1,0 +1,16 @@
+h1 {
+    color:red;
+
+}  
+p {
+    color:orange;
+
+}
+img {
+    width:200px;
+    height:200px;
+    border-radius: 50%;
+    object-fit: cover;
+    align-items:center;
+
+}
